@@ -40,8 +40,8 @@ Comment puis-je préparer ma piscine pour l'hiver ?
 Il est conseillé de vider partiellement l'eau, de nettoyer les filtres, et de protéger la piscine contre les intempéries. Nous proposons un service de maintenance saisonnière.
 5. Contact
 Coordonnées :
-Téléphone : [Votre numéro]
-Courriel : [Votre courriel]
+Téléphone : +2250586029801
+Courriel : ericduezan@gmail.com
 Adresse : Abidjan, Côte d'Ivoire
 Formulaire de contact :
 Un formulaire simple pour permettre aux visiteurs de soumettre des demandes de devis ou de poser des questions. Le formulaire devrait inclure :
